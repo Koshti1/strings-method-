@@ -20,4 +20,3 @@ print(str2.startswith("hello"))
 print(str2.endswith("beginers"))  
 
 #many string methods available on chartgpt i run this only because time issue
-adfadfadfadsfads
